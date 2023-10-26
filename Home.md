@@ -64,4 +64,19 @@ if__name__= '__main__':
    print("Hello World!")
 ```
 
+## Links
+
+* [Ualg] (https://ualg.pt)
+* Um link para o ficheiro [README] () no mesmo 
+repositório
+*Link para outra página do mesmo wiki: **TODO**
+
+#### Links de referência
+
+[ualg]: https://www.ualg.pt
+[google]: https://google.com
+[1]: https://github.com
+## Imagens
+
+
 
